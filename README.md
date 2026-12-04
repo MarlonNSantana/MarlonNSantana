@@ -46,19 +46,19 @@ Sou desenvolvedor full stack e gosto de tirar ideias do papel, seja um site, um 
 ![3D](https://skillicons.dev/icons?i=threejs)
 &nbsp;Three.js, WebGL, GSAP e shaders
 
-## No que ando mexendo
+## O que posso fazer por você
 
-- **Wolf English Academy:** a página de um curso de inglês online
-- **Afina:** um afinador para instrumentos de sopro e de cordas, para iPhone e Android
-- **Mia:** uma assistente virtual que estou fazendo para a minha casa
-- **HomeLAB:** meu laboratório em casa, com Raspberry Pi, rede e automação
-
-Boa parte desses repositórios é privada, mas dá para ver mais no [meu site](https://marlonsantana.com).
+- 🌐 Sites e landing pages
+- ⚙️ Sistemas, APIs e bancos de dados
+- 📱 Aplicativos para iPhone e Android
+- ✨ Animações e experiências 3D para sites
 
 ---
 
 <div align="center">
 
-Tem um projeto, uma ideia ou só quer trocar uma ideia? [Me chama](mailto:suporte@marlonsantana.com).
+Tem um projeto ou uma ideia? [Me chama](mailto:suporte@marlonsantana.com).
+
+**Quer ver mais? Acesse meu site: [marlonsantana.com](https://marlonsantana.com)**
 
 </div>
